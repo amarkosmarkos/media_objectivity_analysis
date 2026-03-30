@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+feedparser==6.0.11
+beautifulsoup4==4.12.3
+sentence-transformers==3.3.1
+spacy==3.8.4
+hdbscan==0.8.40
+scikit-learn==1.5.2
+pysentimiento==0.7.3
+openai==1.59.5
+pydantic==2.10.4
+numpy==1.26.4
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
