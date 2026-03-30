@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Libre Caslon Text", "Georgia", "Times New Roman", serif;
+  --font-body: "Source Serif 4", "Georgia", ui-serif, serif;
+  --font-ui: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-ui);
+  --font-serif: var(--font-body);
+  --color-paper: #faf9f6;
+  --color-paper-elevated: #ffffff;
+  --color-ink: #121212;
+  --color-ink-muted: #595959;
+  --color-ink-faint: #8a8a8a;
+  --color-rule: #d9d9d6;
+  --color-rule-strong: #121212;
+  --color-masthead: #121212;
+  --color-accent-editorial: #326891;
+  --color-accent-blue: #326891;
+  --color-accent-amber: #735c12;
+  --color-accent-red: #8b0000;
+  --color-accent-green: #1a5f1a;
+  --color-dark-border: var(--color-rule);
+  --color-dark: var(--color-paper);
+  --color-dark-card: var(--color-paper-elevated);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.55;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.paper-grain {
+  background-image: radial-gradient(
+      ellipse 120% 80% at 50% -20%,
+      rgba(255, 255, 255, 0.55),
+      transparent 55%
+    ),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+}
+
+.headline-display {
+  font-family: var(--font-display);
+}
+
+.headline-serif {
+  font-family: var(--font-body);
+}
+
+.paper-panel {
+  background: var(--color-paper-elevated);
+  border: 1px solid var(--color-rule);
+  box-shadow:
+    0 1px 0 rgba(18, 18, 18, 0.04),
+    0 8px 24px rgba(18, 18, 18, 0.05);
+}
+
+.paper-panel:hover {
+  border-color: #c4c4bf;
+  box-shadow:
+    0 1px 0 rgba(18, 18, 18, 0.06),
+    0 10px 28px rgba(18, 18, 18, 0.06);
+}
+
+.rule-double {
+  border-style: solid;
+  border-width: 0 0 1px;
+  border-color: var(--color-rule-strong);
+  box-shadow: 0 1px 0 0 var(--color-rule-strong);
+  padding-bottom: 0.25rem;
+  margin-bottom: -1px;
+}
+
+.rule-single {
+  border-bottom: 1px solid var(--color-rule);
+}
+
+/* Thin NYT-style hairline under masthead */
+.masthead-rule {
+  height: 0;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  border: 0;
+  border-top: 1px solid var(--color-rule-strong);
+}
+
+.glass-card {
+  background: var(--color-paper-elevated);
+  border: 1px solid var(--color-rule);
+  box-shadow:
+    0 1px 0 rgba(18, 18, 18, 0.04),
+    0 8px 24px rgba(18, 18, 18, 0.05);
+  backdrop-filter: none;
+}
+
+.glass-card:hover {
+  border-color: #c4c4bf;
+  box-shadow:
+    0 1px 0 rgba(18, 18, 18, 0.06),
+    0 10px 28px rgba(18, 18, 18, 0.06);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b8b8b3;
+}
